@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <constant name="lectures">
+    <number>36.0</number>
+  </constant>
+  <constant name="practices">
+    <number>18.0</number>
+  </constant>
+  <constant name="total">
+    <number>54.0</number>
+  </constant>
+  <constant name="credits">
+    <number>1.5</number>
+  </constant>
+  <constant name="teacher">
+    <string>Иванов И. И.</string>
+  </constant>
+  <constant name="groups">
+    <array>
+      <array>
+        <string>ИКБО-17-25</string>
+        <string>ИКБО-18-25</string>
+      </array>
+      <array>
+        <string>ИКБО-01-25</string>
+      </array>
+    </array>
+  </constant>
+  <constant name="teachername">
+    <number>12.0</number>
+  </constant>
+</config>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <constant name="port">
+    <number>8080.0</number>
+  </constant>
+  <constant name="workers">
+    <number>4.0</number>
+  </constant>
+  <constant name="timeout">
+    <number>120.0</number>
+  </constant>
+  <constant name="maxconn">
+    <number>1250.0</number>
+  </constant>
+  <constant name="hosts">
+    <array>
+      <string>alpha.local</string>
+      <string>beta.local</string>
+      <string>gamma.local</string>
+    </array>
+  </constant>
+  <constant name="hostcount">
+    <number>3.0</number>
+  </constant>
+</config>

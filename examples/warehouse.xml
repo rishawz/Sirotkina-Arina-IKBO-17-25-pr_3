@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <constant name="price">
+    <number>120.5</number>
+  </constant>
+  <constant name="quantity">
+    <number>40.0</number>
+  </constant>
+  <constant name="stock">
+    <number>4820.0</number>
+  </constant>
+  <constant name="loss">
+    <number>4320.0</number>
+  </constant>
+  <constant name="bundle">
+    <array>
+      <number>130.5</number>
+      <number>241.0</number>
+      <string>set</string>
+    </array>
+  </constant>
+  <constant name="empty">
+    <array />
+  </constant>
+</config>
